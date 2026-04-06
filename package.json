@@ -1,5 +1,5 @@
 {
-  "name": "defaultmap",
+  "name": "@jdfwarrior/defaultmap",
   "version": "0.1.0",
   "description": "A typesafe Map that returns a default value for missing keys",
   "keywords": ["map", "default", "typescript", "defaultmap"],
